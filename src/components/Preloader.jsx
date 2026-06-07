@@ -6,7 +6,7 @@ export default function Preloader({ onComplete }) {
   const [isHidden, setIsHidden] = useState(false);
   const frameCount = 40;
   const loadedRef = useRef(0);
-  const imageFolder = './ezgif-3fb4d34ba323be51-jpg';
+  const imageFolder = '/ezgif-3fb4d34ba323be51-jpg';
 
   useEffect(() => {
     for (let i = 1; i <= frameCount; i++) {

@@ -6,7 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
   
   // --- Constants and State ---
   const frameCount = 40;
-  const imageFolder = './ezgif-3fb4d34ba323be51-jpg';
+  const imageFolder = '/ezgif-3fb4d34ba323be51-jpg';
   
   const images = [];
   let loadedCount = 0;
