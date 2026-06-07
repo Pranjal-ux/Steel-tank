@@ -11,7 +11,7 @@ export default function CanvasViewer() {
   const [overlayVisible, setOverlayVisible] = useState(true);
 
   const frameCount = 40;
-  const imageFolder = './ezgif-3fb4d34ba323be51-jpg';
+  const imageFolder = '/ezgif-3fb4d34ba323be51-jpg';
 
   // State to track scroll and animation frames
   const animStateRef = useRef({
